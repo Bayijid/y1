@@ -73,20 +73,20 @@ cd y1
 
 <div align="center">
 
-  <img src="https://github.com/Dsx7.png" width="100px" style="border-radius: 50%;" alt="Avatar">
+  <img src="https://github.com/Bayijid.png" width="100px" style="border-radius: 50%;" alt="Avatar">
 
-  <h3>Dsx7</h3>
+  <h3>Bayijid</h3>
 
   <p>Developer &amp; Creator</p>
 
   <p>
-    <a href="https://github.com/Dsx7">
-      <img src="https://img.shields.io/github/followers/Dsx7?style=social" alt="GitHub Followers">
+    <a href="https://github.com/Bayijid">
+      <img src="https://img.shields.io/github/followers/Bayijid?style=social" alt="GitHub Followers">
     </a>
   </p>
 
   <p>
-    <a href="https://github.com/Dsx7">
+    <a href="https://github.com/Bayijid">
       <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
     </a>
     <a href="https://facebook.com/Bayijid">
@@ -94,9 +94,6 @@ cd y1
     </a>
     <a href="https://linkedin.com/in/bayazid603">
       <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-    </a>
-    <a href="https://twitter.com/bayazid603">
-      <img src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white" alt="X">
     </a>
   </p>
 
