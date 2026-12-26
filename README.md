@@ -13,14 +13,14 @@
     <a href="https://ytthumbnaildownloader.eu.org/">
       <img src="https://img.shields.io/badge/🚀_Launch_Live_App-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Live Demo">
     </a>
-    <a href="https://github.com/Dsx7/y1">
+    <a href="https://github.com/Bayijid/y1">
       <img src="https://img.shields.io/badge/📂_View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Code">
     </a>
   </p>
 
   <p>
-    <img src="https://img.shields.io/github/repo-size/Dsx7/y1?style=flat-square&color=blue" alt="Size">
-    <img src="https://img.shields.io/github/last-commit/Dsx7/y1?style=flat-square&color=orange" alt="Last Commit">
+    <img src="https://img.shields.io/github/repo-size/Bayijid/y1?style=flat-square&color=blue" alt="Size">
+    <img src="https://img.shields.io/github/last-commit/Bayijid/y1?style=flat-square&color=orange" alt="Last Commit">
     <img src="https://img.shields.io/badge/Edition-2027-3b82f6?style=flat-square" alt="2027 Edition">
     <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License">
   </p>
@@ -60,7 +60,7 @@
       <h2>💾 Local Run</h2>
       <p>No build steps. No npm. Just clone and open.</p>
       <pre>
-git clone https://github.com/Dsx7/y1.git
+git clone https://github.com/Bayijid/y1.git
 cd y1
 # Open index.html or serve locally</pre>
     </td>
@@ -89,9 +89,6 @@ cd y1
     <a href="https://github.com/Dsx7">
       <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
     </a>
-    <a href="https://instagram.com/bayazid603">
-      <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" alt="Instagram">
-    </a>
     <a href="https://facebook.com/Bayijid">
       <img src="https://img.shields.io/badge/Facebook-%231877F2.svg?style=for-the-badge&logo=Facebook&logoColor=white" alt="Facebook">
     </a>
@@ -101,13 +98,6 @@ cd y1
     <a href="https://twitter.com/bayazid603">
       <img src="https://img.shields.io/badge/X-%23000000.svg?style=for-the-badge&logo=X&logoColor=white" alt="X">
     </a>
-    <a href="mailto:bayazidhasan603@proton.me">
-      <img src="https://img.shields.io/badge/Proton_Mail-6D4AFF?style=for-the-badge&logo=protonmail&logoColor=white" alt="Email">
-    </a>
-  </p>
-
-  <p>
-    <i>Contact: <a href="mailto:bayazidhasan603@proton.me">bayazidhasan603@proton.me</a></i>
   </p>
 
   <p>
