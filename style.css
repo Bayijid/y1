@@ -1646,12 +1646,14 @@ footer {
 
 @media (max-width: 640px) {
     .app-container {
-        padding: 12px 12px 28px;
+        padding: 10px 12px 28px;
     }
 
     .header {
         border-radius: var(--radius-lg);
-        padding: 12px 14px;
+        padding: 10px 12px;
+        gap: 8px;
+        margin-bottom: 12px;
         flex-direction: column;
         align-items: stretch;
     }
@@ -1662,16 +1664,82 @@ footer {
 
     .nav-links {
         justify-content: center;
+        gap: 4px;
     }
 
-    .card {
+    .nav-link {
+        font-size: 0.8rem;
+        padding: 5px 10px;
+    }
+
+    /* Place the downloader & input box immediately after the header on mobile */
+    .app-container > .card:not(.subpage-card) {
+        order: 1;
+        padding: 14px 12px;
+        border-radius: var(--radius-lg);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .app-container > .subpage-card {
         padding: 18px 14px;
         border-radius: var(--radius-lg);
     }
 
+    .app-container > .hero-intro {
+        order: 2;
+        margin-top: 22px;
+        margin-bottom: 0;
+    }
+
+    .app-container > .history-card {
+        order: 3;
+    }
+
+    .app-container > .content-wrapper {
+        order: 4;
+        margin-top: 24px;
+    }
+
+    .app-container > footer {
+        order: 5;
+    }
+
+    #singleModePane:not(.hidden) {
+        display: contents;
+    }
+
     .input-shell {
+        order: 1;
         flex-wrap: wrap;
         padding: 8px 10px;
+    }
+
+    .workspace-topbar {
+        order: 2;
+        margin-top: 12px;
+        margin-bottom: 6px;
+        gap: 10px;
+    }
+
+    #videoMetaBar {
+        order: 3;
+        margin-top: 10px;
+    }
+
+    .studio-tabs {
+        order: 4;
+        margin-top: 12px;
+    }
+
+    #paneStudio,
+    #paneAll,
+    #paneMockup {
+        order: 5;
+    }
+
+    #batchModePane:not(.hidden) {
+        order: 1;
     }
 
     .input-actions {
