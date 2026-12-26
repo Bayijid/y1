@@ -1,6 +1,8 @@
 {
-    "name": "YTThumbnailDownloader",
-    "short_name": "YT Thumb Downloader",
+    "name": "YTGrabber 2027 — YouTube Thumbnail Downloader",
+    "short_name": "YTGrabber",
+    "description": "Fast, privacy-first YouTube thumbnail downloader & creator studio (2027 Edition).",
+    "start_url": "/",
     "icons": [
         {
             "src": "/android-chrome-192x192.png",
@@ -13,7 +15,7 @@
             "type": "image/png"
         }
     ],
-    "theme_color": "#ffffff",
-    "background_color": "#ffffff",
+    "theme_color": "#090d16",
+    "background_color": "#090d16",
     "display": "standalone"
 }

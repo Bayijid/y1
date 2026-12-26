@@ -4,49 +4,82 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - YouTube Thumbnail Downloader</title>
+    <title>About Us — YTGrabber 2027 | YouTube Thumbnail Downloader</title>
+    <meta name="description" content="Learn about YTGrabber 2027, the fast, ad-free, 100% client-side YouTube thumbnail downloader and creator studio.">
+    <meta name="theme-color" content="#090d16">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
     <div class="app-container">
         <header class="header">
-            <div class="logo">
-                <a href="index.html" style="text-decoration:none; color:white;">
-                    <span class="icon">🖼️</span> YT<b>Grabber</b>
-                </a>
-            </div>
+            <a href="index.html" class="logo-link">
+                <span class="logo-mark" aria-hidden="true">🖼️</span>
+                <span class="logo-text">YT<b>Grabber</b></span>
+                <span class="year-pill">2027</span>
+            </a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="index.html" class="nav-link">Downloader</a>
+                <a href="about.html" class="nav-link active">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="essentials.html" class="nav-link">Privacy &amp; Terms</a>
+            </nav>
         </header>
 
-        <main class="card legal-card">
-            <h1 class="card-title">About YTGrabber</h1>
-            <p class="card-subtitle">The story behind the tool.</p>
-
-            <div class="legal-content">
-                <p>Welcome to <strong>YTGrabber</strong>, the fastest and most reliable online tool for downloading YouTube video thumbnails.</p>
-
-                <h3>Our Mission</h3>
-                <p>We created this tool because we realized how difficult it was for creators, designers, and students to access the high-quality cover images of YouTube videos for their projects. Our goal is to provide a free, ad-free, and registration-free
-                    experience.</p>
-
-                <h3>How It Works</h3>
-                <p>Our intelligent system connects directly to YouTube's public API endpoints to fetch the highest resolution image available (up to 4K). We optimize the delivery so you can save it instantly to your device.</p>
-
-                <h3>Why Choose Us?</h3>
-                <ul>
-                    <li><strong>Speed:</strong> Instant processing.</li>
-                    <li><strong>Privacy:</strong> No data collection.</li>
-                    <li><strong>Quality:</strong> We always fetch the maximum resolution (HD/4K).</li>
-                </ul>
+        <main class="card subpage-card">
+            <div class="hero-intro" style="margin-bottom: 22px;">
+                <div class="edition-badge">
+                    <span class="edition-dot" aria-hidden="true"></span>
+                    2027 Edition
+                </div>
+                <h1 class="card-title">About YTGrabber</h1>
+                <p class="card-subtitle">Built for creators, designers, and anyone who needs clean YouTube cover art fast.</p>
             </div>
 
-            <br>
-            <a href="index.html" class="btn btn-outline" style="text-decoration:none;">Go Back Home</a>
+            <div class="legal-content">
+                <section>
+                    <h2>Our Mission</h2>
+                    <p><strong>YTGrabber</strong> started with a simple goal: accessing high-resolution YouTube video thumbnails shouldn't require cluttered ad-filled sites, broken redirects, or paid subscriptions. In 2027, we rebuilt YTGrabber into a full browser-based Creator Studio.</p>
+                </section>
+
+                <section>
+                    <h2>What Makes YTGrabber 2027 Different</h2>
+                    <ul>
+                        <li><strong>True Resolution Probing:</strong> Detects which sizes actually exist on YouTube's CDN instead of serving blurry 120×90 placeholder images.</li>
+                        <li><strong>In-Browser Studio:</strong> Convert to PNG, JPG, or WebP, crop 4:3 black letterbox bars into clean 16:9 frames, copy bitmaps directly to your clipboard, and extract dominant HEX color palettes.</li>
+                        <li><strong>Creator Mockup &amp; Safe-Zone Tools:</strong> Preview how your thumbnail looks inside Dark or Light YouTube feeds and check timestamp safe-zones before publishing.</li>
+                        <li><strong>Batch ZIP Export:</strong> Paste up to 25 links at once and package every thumbnail into a single `.zip` file right inside your browser.</li>
+                        <li><strong>100% Client-Side Privacy:</strong> No backend tracking, no image uploads, and zero persistent tracking cookies.</li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h2>Open Source</h2>
+                    <p>YTGrabber is open source and lightweight—pure HTML, CSS, and vanilla JavaScript with zero build dependencies. Explore the code on <a href="https://github.com/Dsx7/y1" target="_blank" rel="noopener noreferrer">GitHub (Dsx7/y1)</a>.</p>
+                </section>
+            </div>
+
+            <div style="margin-top: 24px; display: flex; gap: 10px; flex-wrap: wrap;">
+                <a href="index.html" class="btn btn-primary" style="width: auto;">← Open Thumbnail Studio</a>
+                <a href="contact.html" class="btn btn-outline">Contact Developer</a>
+            </div>
         </main>
 
         <footer>
-            <p>© 2026 YTGrabber.</p>
+            <div class="footer-inner">
+                <div class="footer-links">
+                    <a href="index.html">Downloader</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="essentials.html">Privacy &amp; Terms</a>
+                </div>
+                <p>© 2027 YTGrabber. All rights reserved.</p>
+            </div>
         </footer>
     </div>
 </body>

@@ -4,23 +4,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Page Not Found | YTGrabber</title>
+    <title>404 Page Not Found — YTGrabber 2027</title>
+    <meta name="theme-color" content="#090d16">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
     <div class="app-container">
-        <main class="card" style="margin-top: 10vh; max-width: 500px;">
-            <div style="font-size: 4rem;">😕</div>
-            <h1 class="card-title">404</h1>
-            <h2 style="color:white; margin-bottom:10px;">Page Not Found</h2>
-            <p class="card-subtitle">Oops! We couldn't find the thumbnail or page you were looking for.</p>
-
-            <a href="index.html" class="btn btn-primary" style="text-decoration:none; display:inline-block; margin-top:20px;">
-                Return Home
+        <header class="header">
+            <a href="index.html" class="logo-link">
+                <span class="logo-mark" aria-hidden="true">🖼️</span>
+                <span class="logo-text">YT<b>Grabber</b></span>
+                <span class="year-pill">2027</span>
             </a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="index.html" class="nav-link">Downloader</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="essentials.html" class="nav-link">Privacy &amp; Terms</a>
+            </nav>
+        </header>
+
+        <main class="card subpage-card" style="max-width: 520px; text-align: center; margin-top: 4vh;">
+            <div style="font-size: 4rem; margin-bottom: 10px;" aria-hidden="true">😕</div>
+            <h1 class="card-title">404 — Page Not Found</h1>
+            <p class="card-subtitle" style="margin-bottom: 24px;">Oops! We couldn't find the thumbnail or page you were looking for.</p>
+
+            <div style="display: flex; gap: 10px; justify-content: center; flex-wrap: wrap;">
+                <a href="index.html" class="btn btn-primary" style="width: auto;">Return Home</a>
+                <a href="contact.html" class="btn btn-outline">Contact Support</a>
+            </div>
         </main>
+
+        <footer>
+            <div class="footer-inner">
+                <div class="footer-links">
+                    <a href="index.html">Downloader</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="essentials.html">Privacy &amp; Terms</a>
+                </div>
+                <p>© 2027 YTGrabber. All rights reserved.</p>
+            </div>
+        </footer>
     </div>
 </body>
 

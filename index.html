@@ -5,108 +5,345 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>YouTube Thumbnail Downloader 2026 | Save 4K & HD Images</title>
-    <meta name="description" content="Download YouTube thumbnails in 4K, 1080p, and HD instantly. The fastest, free online YT thumbnail grabber tool. No ads, no registration.">
-    <meta name="keywords" content="YouTube Thumbnail Downloader, 4K Thumbnail, Save YT Image, YouTube Cover Downloader, Free Tool 2026">
+    <title>YouTube Thumbnail Downloader 2027 | Save 4K, HD, PNG &amp; WebP — YTGrabber</title>
+    <meta name="description" content="Download YouTube thumbnails in MaxRes HD, WebP, PNG, or JPG in 2027. Supports Videos, Shorts &amp; Live streams with 16:9 black-bar crop, palette extractor, YouTube feed mockup, and batch ZIP export.">
+    <meta name="keywords" content="YouTube Thumbnail Downloader 2027, YTGrabber, Save YouTube Thumbnail PNG, YouTube Shorts Thumbnail Downloader, Batch Thumbnail ZIP, YouTube Cover Grabber">
     <link rel="canonical" href="https://ytthumbnaildownloader.eu.org/">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#0f172a">
+    <meta name="theme-color" content="#090d16">
 
-    <meta property="og:title" content="YouTube Thumbnail Downloader | 4K & HD">
-    <meta property="og:description" content="Get high-quality YouTube thumbnails in one click. Free, fast, and secure.">
+    <meta property="og:title" content="YTGrabber 2027 — Next-Gen YouTube Thumbnail Downloader &amp; Studio">
+    <meta property="og:description" content="Grab max-res YouTube thumbnails, auto-crop 16:9 black bars, export PNG/WebP/JPG, extract color palettes, preview feed mockups, and batch-download ZIPs — 100% client-side.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://ytthumbnaildownloader.eu.org/">
+    <meta property="og:image" content="https://ytthumbnaildownloader.eu.org/android-chrome-512x512.png">
 
-    <link rel="icon" type="image/png" href="favicon-32x32.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="YTGrabber 2027 — Next-Gen YouTube Thumbnail Downloader">
+    <meta name="twitter:description" content="Save YouTube video, Shorts, and Live thumbnails with built-in format conversion, palette extractor, and batch ZIP export.">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
     <link rel="apple-touch-icon" href="apple-touch-icon.png">
-
-    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="site.webmanifest">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 
     <script type="application/ld+json">
         {
             "@context": "https://schema.org",
             "@type": "WebApplication",
-            "name": "YouTube Thumbnail Downloader",
+            "name": "YTGrabber — YouTube Thumbnail Downloader 2027",
             "url": "https://ytthumbnaildownloader.eu.org/",
-            "applicationCategory": "Multimedia",
+            "applicationCategory": "MultimediaApplication",
             "operatingSystem": "Any",
+            "softwareVersion": "2027.1",
+            "description": "Free, privacy-first browser tool to extract, inspect, convert, and batch-download YouTube thumbnails for videos, Shorts, and Live streams.",
+            "featureList": [
+                "Supports watch, youtu.be, Shorts, Live, Embed, Music links, and raw Video IDs",
+                "Real availability & resolution probing across MaxRes, WebP, HQ720, SD, HQ, MQ, Shorts 9:16, and video frames",
+                "Client-side PNG, JPG, and WebP conversion plus 16:9 black-bar auto-crop",
+                "One-click Copy Image to clipboard and dominant color palette extractor",
+                "Live YouTube Feed Mockup & safe-zone overlay",
+                "Batch multi-URL extraction and client-side ZIP download"
+            ],
             "offers": {
                 "@type": "Offer",
-                "price": "0"
+                "price": "0",
+                "priceCurrency": "USD"
             }
         }
     </script>
 </head>
 
 <body>
-
     <div class="app-container">
         <header class="header">
-            <div class="logo">
-                <span class="icon">🖼️</span> YT<b>Grabber</b>
-            </div>
+            <a href="index.html" class="logo-link">
+                <span class="logo-mark" aria-hidden="true">🖼️</span>
+                <span class="logo-text">YT<b>Grabber</b></span>
+                <span class="year-pill">2027</span>
+            </a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="index.html" class="nav-link active">Downloader</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="essentials.html" class="nav-link">Privacy &amp; Terms</a>
+            </nav>
         </header>
 
+        <section class="hero-intro">
+            <div class="edition-badge">
+                <span class="edition-dot" aria-hidden="true"></span>
+                2027 Studio Edition · 100% Client-Side · Zero Ads
+            </div>
+            <h1 class="card-title">YouTube Thumbnail Downloader &amp; Creator Studio</h1>
+            <p class="card-subtitle">Extract max-resolution thumbnails from Videos, Shorts, and Live streams. Convert to PNG/WebP, crop black bars, grab color palettes, preview feed mockups, or batch-export ZIPs.</p>
+        </section>
+
         <main class="card">
-            <h1 class="card-title">YouTube Thumbnail Downloader</h1>
-            <p class="card-subtitle">Paste a video link below to save the HD image.</p>
+            <div class="workspace-topbar">
+                <div class="mode-switch" role="group" aria-label="Extractor mode">
+                    <button type="button" id="modeSingleBtn" class="mode-btn active" aria-pressed="true">Single Video</button>
+                    <button type="button" id="modeBatchBtn" class="mode-btn" aria-pressed="false">Batch / ZIP</button>
+                </div>
 
-            <div class="input-group">
-                <input type="text" id="url" placeholder="https://youtube.com/watch?v=..." autocomplete="off">
+                <div class="sample-chips" aria-label="Try example links">
+                    <span class="sample-label">Try sample:</span>
+                    <button type="button" class="chip-btn" data-sample="https://www.youtube.com/watch?v=dQw4w9WgXcQ">HD Classic</button>
+                    <button type="button" class="chip-btn" data-sample="https://www.youtube.com/watch?v=k8mOAV0KJLE">Gaming</button>
+                    <button type="button" class="chip-btn" data-sample="https://www.youtube.com/shorts/jNQXAC9IVRw">Shorts / Legacy</button>
+                </div>
             </div>
 
-            <div class="controls">
-                <button class="btn btn-outline" onclick="dynamicUrl(0)">Default</button>
-                <button class="btn btn-outline" onclick="dynamicUrl(1)">High Res (HD)</button>
-                <button class="btn btn-outline" onclick="dynamicUrl(2)">Max (4K)</button>
-                <button class="btn btn-primary" onclick="download()">Download Image ↓</button>
+            <!-- SINGLE VIDEO MODE -->
+            <div id="singleModePane">
+                <div class="input-shell">
+                    <span class="input-icon" aria-hidden="true">🔗</span>
+                    <label for="urlInput" class="sr-only">YouTube URL or Video ID</label>
+                    <input type="text" id="urlInput" class="url-input" placeholder="Paste any YouTube URL (watch, shorts, live, youtu.be) or 11-char ID..." autocomplete="off" spellcheck="false">
+                    <div class="input-actions">
+                        <button type="button" id="pasteBtn" class="icon-action-btn" title="Paste from clipboard">📋 Paste</button>
+                        <button type="button" id="clearBtn" class="icon-action-btn hidden" title="Clear input">✕</button>
+                        <button type="button" id="grabBtn" class="grab-btn">Grab</button>
+                    </div>
+                </div>
+
+                <div id="videoMetaBar" class="video-meta-bar hidden">
+                    <div class="meta-left">
+                        <div id="metaBadges" class="meta-badges"></div>
+                        <div id="videoTitle" class="video-title-text">Loading video info...</div>
+                        <div id="videoAuthorWrap" class="video-author-text"></div>
+                    </div>
+                    <div class="meta-right">
+                        <a id="watchOnYtLink" class="watch-link" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">Open on YouTube ↗</a>
+                    </div>
+                </div>
+
+                <div class="studio-tabs" role="tablist" aria-label="Thumbnail studio views">
+                    <button type="button" id="tabStudioBtn" class="tab-btn active" role="tab" aria-selected="true">🎨 Preview &amp; Studio</button>
+                    <button type="button" id="tabAllBtn" class="tab-btn" role="tab" aria-selected="false">📐 All Sizes &amp; Frames <span id="allCountBadge" class="tab-count">0</span></button>
+                    <button type="button" id="tabMockupBtn" class="tab-btn" role="tab" aria-selected="false">📺 YouTube Feed Mockup</button>
+                </div>
+
+                <!-- TAB 1: PREVIEW & STUDIO -->
+                <div id="paneStudio" role="tabpanel">
+                    <div id="qualityStrip" class="quality-strip" aria-label="Available thumbnail resolutions"></div>
+
+                    <div class="preview-stage-grid">
+                        <div id="previewFrameWrap" class="preview-frame-wrap">
+                            <img id="previewImg" src="" alt="YouTube Thumbnail Preview" title="Click to open fullscreen lightbox">
+                            <div id="previewOverlayPills" class="preview-overlay-pills"></div>
+                            <div class="zoom-hint-pill">🔍 Click image to zoom</div>
+
+                            <div id="safeZoneOverlay" class="safe-zone-overlay hidden" aria-hidden="true">
+                                <div class="safe-zone-grid-v1"></div>
+                                <div class="safe-zone-grid-v2"></div>
+                                <div class="safe-zone-grid-h1"></div>
+                                <div class="safe-zone-grid-h2"></div>
+                                <div class="safe-zone-corner">Watch Later / Queue</div>
+                                <div class="safe-zone-timestamp">12:34</div>
+                            </div>
+                        </div>
+
+                        <aside class="studio-panel" aria-label="Export and creator tools">
+                            <div class="panel-heading">Export Studio</div>
+
+                            <div class="control-row">
+                                <label for="exportFormatSelect" class="control-label">Export Format</label>
+                                <select id="exportFormatSelect" class="select-control">
+                                    <option value="original">Original (YouTube Native)</option>
+                                    <option value="png">PNG (Lossless)</option>
+                                    <option value="jpg">JPG (High Quality 95%)</option>
+                                    <option value="webp">WebP (Next-Gen 92%)</option>
+                                </select>
+                            </div>
+
+                            <div class="toggle-list">
+                                <label class="toggle-item" for="crop16x9Toggle">
+                                    <span>✂️ Auto-Crop 16:9 (Remove 4:3 Bars)</span>
+                                    <input type="checkbox" id="crop16x9Toggle">
+                                </label>
+                                <label class="toggle-item" for="safeZoneToggle">
+                                    <span>📐 Show YouTube Safe-Zone</span>
+                                    <input type="checkbox" id="safeZoneToggle">
+                                </label>
+                            </div>
+
+                            <button type="button" id="downloadBtn" class="btn btn-primary">↓ Download Thumbnail</button>
+
+                            <div class="secondary-actions-grid">
+                                <button type="button" id="copyImageBtn" class="btn btn-outline">🖼️ Copy Image</button>
+                                <button type="button" id="copyUrlBtn" class="btn btn-outline">🔗 Copy URL</button>
+                            </div>
+
+                            <div id="paletteBox" class="palette-box">
+                                <div class="palette-header">
+                                    <span class="panel-heading">Color Palette</span>
+                                    <span class="palette-hint">Click HEX to copy</span>
+                                </div>
+                                <div id="paletteSwatches" class="palette-swatches"></div>
+                            </div>
+                        </aside>
+                    </div>
+                </div>
+
+                <!-- TAB 2: ALL SIZES & FRAMES -->
+                <div id="paneAll" class="all-grid-section hidden" role="tabpanel">
+                    <div class="grid-subheading">📐 Detected Resolutions</div>
+                    <div id="variantsGrid" class="variants-grid"></div>
+
+                    <div class="grid-subheading">🎞️ Auto-Captured Video Frames (Start / Mid / End)</div>
+                    <div id="framesGrid" class="variants-grid"></div>
+                </div>
+
+                <!-- TAB 3: YOUTUBE FEED MOCKUP -->
+                <div id="paneMockup" class="hidden" role="tabpanel">
+                    <div class="mockup-controls">
+                        <div class="mode-switch" role="group" aria-label="Mockup theme">
+                            <button type="button" id="mockupDarkBtn" class="mode-btn active">🌙 Dark Mode</button>
+                            <button type="button" id="mockupLightBtn" class="mode-btn">☀️ Light Mode</button>
+                        </div>
+                        <div class="mode-switch" role="group" aria-label="Mockup layout">
+                            <button type="button" id="mockupLayoutGridBtn" class="mode-btn active">Home Feed</button>
+                            <button type="button" id="mockupLayoutSidebarBtn" class="mode-btn">Up-Next Sidebar</button>
+                        </div>
+                    </div>
+
+                    <div class="mockup-edit-row">
+                        <label for="mockupTitleInput" class="sr-only">Test video title in mockup</label>
+                        <input type="text" id="mockupTitleInput" class="text-control" placeholder="Edit title to test how it reads beside the thumbnail...">
+                        <label for="mockupDurationInput" class="sr-only">Duration badge text</label>
+                        <input type="text" id="mockupDurationInput" class="text-control" value="12:34" placeholder="Duration (e.g. 12:34)">
+                    </div>
+
+                    <div id="ytMockupCanvas" class="yt-mockup-canvas yt-dark">
+                        <div id="ytFeedGrid" class="yt-feed-grid"></div>
+                    </div>
+                </div>
             </div>
 
-            <div class="preview-area">
-                <img id="img" src="https://img.youtube.com/vi/k8mOAV0KJLE/maxresdefault.jpg" alt="Thumbnail Preview" onclick="fullPage()" title="Click to Zoom">
-                <div class="hint">👆 Tap image to zoom in</div>
+            <!-- BATCH MODE -->
+            <div id="batchModePane" class="batch-panel hidden">
+                <label for="batchInput" class="control-label">Paste multiple YouTube links or video IDs (one per line, space, or comma — up to 25):</label>
+                <textarea id="batchInput" class="batch-textarea" placeholder="https://www.youtube.com/watch?v=dQw4w9WgXcQ&#10;https://youtu.be/k8mOAV0KJLE&#10;https://www.youtube.com/shorts/jNQXAC9IVRw"></textarea>
+
+                <div class="batch-toolbar">
+                    <div class="batch-actions">
+                        <select id="batchQualitySelect" class="select-control" style="width: auto;" aria-label="Batch preferred resolution">
+                            <option value="best">Best Available (Auto)</option>
+                            <option value="maxres_webp">MaxRes WebP</option>
+                            <option value="sd">SD (640×480)</option>
+                            <option value="hq">HQ (480×360)</option>
+                            <option value="mq">MQ 16:9 (320×180)</option>
+                        </select>
+                        <button type="button" id="batchGrabBtn" class="grab-btn">Extract All</button>
+                    </div>
+                    <div class="batch-actions">
+                        <span id="batchZipStatus" class="sample-label"></span>
+                        <button type="button" id="batchZipBtn" class="btn btn-outline hidden">📦 Download All (.ZIP)</button>
+                    </div>
+                </div>
+
+                <div id="batchGrid" class="batch-grid"></div>
             </div>
         </main>
 
-        <section class="content-wrapper">
-            <article class="seo-text">
-                <h2>Why use this Thumbnail Downloader?</h2>
-                <p>Downloading YouTube thumbnails shouldn't be hard. Our tool extracts the highest resolution cover image (up to 4K) directly from YouTube servers. It is perfect for creators needing to archive their work, or designers looking for inspiration.</p>
+        <!-- LOCAL RECENT HISTORY -->
+        <section id="historySection" class="history-card hidden" aria-label="Recent local history">
+            <div class="history-header">
+                <span class="history-title">🕒 Recent Thumbnails (Saved Locally in Browser)</span>
+                <button type="button" id="clearHistoryBtn" class="chip-btn">Clear History</button>
+            </div>
+            <div id="historyStrip" class="history-strip"></div>
+        </section>
 
-                <h3>Supported Qualities</h3>
+        <!-- FEATURES & GUIDE -->
+        <section class="content-wrapper">
+            <div class="features-showcase">
+                <article class="feature-box">
+                    <div class="feature-icon" aria-hidden="true">🎯</div>
+                    <h3>Real Availability Detection</h3>
+                    <p>Unlike basic downloaders that serve tiny 120×90 grey placeholders when MaxRes is missing, YTGrabber probes every resolution and falls back cleanly.</p>
+                </article>
+                <article class="feature-box">
+                    <div class="feature-icon" aria-hidden="true">✂️</div>
+                    <h3>Format Convert &amp; 16:9 Crop</h3>
+                    <p>Export natively or convert directly in-browser to lossless PNG, JPG, or WebP. Strip black letterbox bars from 4:3 thumbnails in one click.</p>
+                </article>
+                <article class="feature-box">
+                    <div class="feature-icon" aria-hidden="true">🎨</div>
+                    <h3>Creator Studio Tools</h3>
+                    <p>Extract dominant hex color palettes, inspect YouTube safe-zones, test titles in Dark/Light Feed Mockups, or copy bitmaps straight to Figma.</p>
+                </article>
+                <article class="feature-box">
+                    <div class="feature-icon" aria-hidden="true">📦</div>
+                    <h3>Batch Queue &amp; ZIP Export</h3>
+                    <p>Drop up to 25 YouTube URLs at once—including Watch, Shorts, Live, Music, and share links—and bundle all thumbnails into a clean ZIP archive.</p>
+                </article>
+            </div>
+
+            <article class="seo-text">
+                <h2>About YTGrabber 2027</h2>
+                <p><strong>YTGrabber</strong> is built for creators, designers, marketers, and archivists who want fast, honest, privacy-first access to YouTube cover images without ads, trackers, or server uploads. Everything runs directly inside your browser.</p>
+
+                <h3>Supported URL Formats &amp; Resolutions</h3>
                 <ul class="feature-list">
-                    <li><strong>Standard:</strong> Small size, fast loading (Default).</li>
-                    <li><strong>High Definition (HD):</strong> 1080p quality, great for most uses.</li>
-                    <li><strong>4K Ultra:</strong> Maximum resolution available (if uploaded in 4K).</li>
+                    <li><strong>All YouTube Links:</strong> Standard <code>watch?v=</code>, mobile <code>m.youtube.com</code>, <code>youtu.be</code> shares, <code>/shorts/</code>, <code>/live/</code>, <code>/embed/</code>, <code>music.youtube.com</code>, dirty tracking URLs, and raw 11-character IDs.</li>
+                    <li><strong>MaxRes (1280×720 JPG &amp; WebP):</strong> The highest-resolution thumbnail YouTube stores for custom HD covers.</li>
+                    <li><strong>SD (640×480) &amp; HQ (480×360):</strong> Standard 4:3 thumbnails—use our 16:9 Auto-Crop toggle to remove top and bottom black bars cleanly.</li>
+                    <li><strong>MQ (320×180) &amp; Shorts (9:16):</strong> Native 16:9 medium covers and vertical <code>oar2.jpg</code> Shorts posters when available, plus 3 auto-captured video frame snapshots.</li>
                 </ul>
 
-                <h3>How to use</h3>
-                <ol>
-                    <li>Copy the URL of the YouTube video.</li>
-                    <li>Paste it into the box above.</li>
-                    <li>Select your desired quality button.</li>
-                    <li>Click <strong>Download</strong> to save to your device.</li>
-                </ol>
+                <h3>Frequently Asked Questions</h3>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>Why is MaxRes (1280×720) unavailable on some videos?</summary>
+                        <p>YouTube only generates <code>maxresdefault</code> when the creator uploaded a custom HD cover or the video is 720p+. Older or low-resolution videos only have SD/HQ/MQ images, which YTGrabber detects automatically.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Are my pasted URLs or downloaded images sent to any server?</summary>
+                        <p>No. Image conversion, 16:9 cropping, color extraction, ZIP creation, and recent history all run locally inside your browser.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary>How do I download thumbnails as PNG instead of JPG or WebP?</summary>
+                        <p>Choose <strong>PNG (Lossless)</strong> in the Export Format dropdown inside Preview &amp; Studio, then click <strong>Download Thumbnail</strong> or <strong>Copy Image</strong>.</p>
+                    </details>
+                </div>
             </article>
         </section>
 
         <footer>
-            <div class="footer-links" style="margin-bottom: 10px;">
-                <a href="about.html" style="color: #94a3b8; text-decoration: none; margin: 0 10px; font-size: 0.9rem;">About</a> |
-                <a href="contact.html" style="color: #94a3b8; text-decoration: none; margin: 0 10px; font-size: 0.9rem;">Contact</a> |
-                <a href="essentials.html" style="color: #94a3b8; text-decoration: none; margin: 0 10px; font-size: 0.9rem;">Privacy & Terms</a>
+            <div class="footer-inner">
+                <div class="footer-links">
+                    <a href="index.html">Downloader</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="essentials.html">Privacy &amp; Terms</a>
+                    <a href="https://github.com/Dsx7/y1" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+                <p>© 2027 YTGrabber. All rights reserved.</p>
             </div>
-            <p>© 2026 YTGrabber. All rights reserved.</p>
         </footer>
     </div>
 
-    <div id="fullpage" onclick="this.style.display='none'">
-        <div class="close-btn">&times;</div>
+    <!-- LIGHTBOX MODAL -->
+    <div id="lightboxModal" class="lightbox-modal hidden" role="dialog" aria-modal="true" aria-label="Fullscreen thumbnail preview">
+        <div class="lightbox-toolbar">
+            <span id="lightboxMeta" class="lightbox-meta">1280 × 720</span>
+            <div class="lightbox-actions">
+                <button type="button" id="lightboxDownloadBtn" class="btn btn-outline btn-sm">↓ Download</button>
+                <button type="button" id="lightboxCloseBtn" class="close-btn" aria-label="Close preview">&times;</button>
+            </div>
+        </div>
+        <img id="lightboxImg" src="" alt="Fullscreen Thumbnail">
     </div>
+
+    <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
 
     <script src="script.js"></script>
 </body>

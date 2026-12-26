@@ -4,43 +4,93 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us - YTGrabber</title>
+    <title>Contact Us — YTGrabber 2027</title>
+    <meta name="description" content="Contact YTGrabber for bug reports, feature suggestions, or general inquiries.">
+    <meta name="theme-color" content="#090d16">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
     <div class="app-container">
         <header class="header">
-            <div class="logo">
-                <a href="index.html" style="text-decoration:none; color:white;">
-                    <span class="icon">🖼️</span> YT<b>Grabber</b>
-                </a>
-            </div>
+            <a href="index.html" class="logo-link">
+                <span class="logo-mark" aria-hidden="true">🖼️</span>
+                <span class="logo-text">YT<b>Grabber</b></span>
+                <span class="year-pill">2027</span>
+            </a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="index.html" class="nav-link">Downloader</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+                <a href="essentials.html" class="nav-link">Privacy &amp; Terms</a>
+            </nav>
         </header>
 
-        <main class="card" style="max-width: 600px;">
-            <h1 class="card-title">Contact Us</h1>
-            <p class="card-subtitle">Have a suggestion or found a bug?</p>
+        <main class="card subpage-card" style="max-width: 680px;">
+            <div class="hero-intro" style="margin-bottom: 18px;">
+                <div class="edition-badge">
+                    <span class="edition-dot" aria-hidden="true"></span>
+                    Get in Touch
+                </div>
+                <h1 class="card-title">Contact Us</h1>
+                <p class="card-subtitle">Have a feature idea, feedback, or spotted a bug? Reach out anytime—we aim to reply within 48 hours.</p>
+            </div>
 
-            <div style="text-align: left; color: #cbd5e1; margin-top: 20px;">
-                <p style="margin-bottom: 20px;">We love hearing from our users! Since this is a free tool, we try our best to respond to all inquiries within 48 hours.</p>
-
-                <div style="background: rgba(255,255,255,0.05); padding: 20px; border-radius: 12px; margin-bottom: 20px;">
-                    <strong>📧 Email:</strong><br>
-                    <a href="mailto:support@ytthumbnaildownloader.eu.org" style="color: var(--primary);">support@ytthumbnaildownloader.eu.org</a>
+            <div class="contact-grid">
+                <div class="contact-box">
+                    <span class="contact-box-label">📧 Direct Email</span>
+                    <a href="mailto:bayazidhasan603@proton.me" class="contact-value" id="contactEmailLink">bayazidhasan603@proton.me</a>
+                    <button type="button" id="copyEmailBtn" class="btn btn-outline btn-sm" style="align-self: flex-start;">📋 Copy Email</button>
                 </div>
 
-                <div style="background: rgba(255,255,255,0.05); padding: 20px; border-radius: 12px;">
-                    <strong>📱 Social Media:</strong><br>
-                    <a href="https://instagram.com/bayazid603" target="_blank" style="color: var(--primary);">Instagram (@bayazid603)</a>
+                <div class="contact-box">
+                    <span class="contact-box-label">📱 Social &amp; GitHub</span>
+                    <a href="https://instagram.com/bayazid603" target="_blank" rel="noopener noreferrer" class="contact-value">Instagram (@bayazid603) ↗</a>
+                    <a href="https://github.com/Dsx7/y1/issues" target="_blank" rel="noopener noreferrer" class="contact-value">GitHub Issues (Dsx7/y1) ↗</a>
                 </div>
             </div>
 
-            <br><br>
-            <a href="index.html" class="btn btn-primary" style="text-decoration:none;">Back to Tool</a>
+            <div style="margin-top: 26px; display: flex; justify-content: center;">
+                <a href="index.html" class="btn btn-primary" style="width: auto;">← Back to YTGrabber</a>
+            </div>
         </main>
+
+        <footer>
+            <div class="footer-inner">
+                <div class="footer-links">
+                    <a href="index.html">Downloader</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="essentials.html">Privacy &amp; Terms</a>
+                </div>
+                <p>© 2027 YTGrabber. All rights reserved.</p>
+            </div>
+        </footer>
     </div>
+
+    <script>
+        (function () {
+            const btn = document.getElementById('copyEmailBtn');
+            if (!btn) return;
+            btn.addEventListener('click', async function () {
+                const email = 'bayazidhasan603@proton.me';
+                try {
+                    await navigator.clipboard.writeText(email);
+                    btn.textContent = '✓ Copied!';
+                } catch (_) {
+                    btn.textContent = email;
+                }
+                setTimeout(function () {
+                    btn.textContent = '📋 Copy Email';
+                }, 2000);
+            });
+        })();
+    </script>
 </body>
 
 </html>
